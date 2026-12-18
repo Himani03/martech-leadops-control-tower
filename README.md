@@ -1,6 +1,6 @@
 # MarTech LeadOps Control Tower
 
-A portfolio project demonstrating how a Data Product Manager can improve B2B marketing lead operations through data quality controls, lead enrichment, scoring, routing, integrations, and measurable operational outcomes.
+A small lead operations pipeline that validates, deduplicates, scores and routes B2B marketing leads, with a dashboard and SQL reports to track lead quality.
 
 > Portfolio/demo project using synthetic data. It is not affiliated with or endorsed by any company. It does not connect to real CRM or marketing automation systems.
 
@@ -12,7 +12,7 @@ Marketing teams lose time and pipeline when lead records arrive incomplete, dupl
 - Normalizes fields and validates email, company, country, consent, and required attributes.
 - Detects duplicates and flags records for review rather than silently discarding them.
 - Enriches records with demo firmographic values using a transparent, deterministic ruleset.
-- Calculates a configurable lead score and assigns a sales region/queue.
+- Calculates a rule-based lead score and assigns a sales region/queue.
 - Stores lead records and processing outcomes in SQLite.
 - Exposes summary KPIs and a Streamlit operations dashboard.
 - Includes SQL analysis, acceptance criteria, UAT scenarios, and automated tests.
@@ -67,7 +67,7 @@ The pipeline creates `data/leadops.db` and processes `data/sample_leads.csv`. Th
 - `requirements.txt`: Python dependencies.
 
 ## Example KPIs
-The dashboard reports total leads, valid leads, invalid records, duplicate records, routed leads, average lead score, and routing distribution. Metrics are calculated from the run data rather than hard-coded.
+The dashboard reports total leads, valid leads, invalid records, duplicate records, routed leads, and routing distribution. Average lead score by queue is in the SQL report. Metrics are calculated from the run data rather than hard-coded.
 
 ## Product management artifacts
 This repository intentionally includes product documentation, not only code:
