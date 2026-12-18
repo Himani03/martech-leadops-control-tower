@@ -80,12 +80,3 @@ This repository intentionally includes product documentation, not only code:
 
 ## Important assumptions
 This is a learning/portfolio implementation. Enrichment values and routing rules are illustrative, not real third-party data. Consent handling is modeled as a validation gate; this is not legal advice or a production compliance implementation. Production use would require approved integrations, security review, access controls, monitoring, and privacy review.
-
-## Suggested resume wording
-After running and reviewing the project, you can describe it as a portfolio project:
-
-**MarTech LeadOps Control Tower | Python, SQL, SQLite, Streamlit, Data Quality, Product Requirements**
-- Built a lead operations prototype that validates, deduplicates, enriches, scores, and routes synthetic B2B marketing leads through a documented workflow.
-- Defined product requirements, user stories, acceptance criteria, UAT scenarios, and KPIs for lead quality, routing coverage, and exception handling.
-- Created SQL reporting and a dashboard to monitor lead funnel health, data-quality failures, duplicates, and routing outcomes.
-
