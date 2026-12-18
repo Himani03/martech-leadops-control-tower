@@ -1,7 +1,7 @@
 Build check: python -m app.pipeline
 
 STDOUT:
-Processed 20 records into /mnt/data/servicenow_martech_leadops_project/data/leadops.db
+Processed 20 records into /data/servicenow_martech_leadops_project/data/leadops.db
 Valid: 16 | Duplicates: 1
 
 STDERR:
